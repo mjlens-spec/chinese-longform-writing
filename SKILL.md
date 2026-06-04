@@ -1,6 +1,6 @@
 ---
 name: chinese-longform-writing
-description: Use this skill when writing, rewriting, editing, reviewing, or planning Chinese longform journalism, nonfiction features, profiles, investigative narratives, business reporting, company analysis, industry features, automotive product/industry articles, platform-to-official-account rewrites, or traditional Chinese magazine-style articles. It helps produce precise, restrained, fact-grounded Chinese prose in the style of a senior Chinese reporter/editor, with strong structure, evidence, and clean language.
+description: Use this skill when writing, rewriting, editing, reviewing, or planning Chinese longform journalism, nonfiction features, profiles, investigative narratives, business reporting, company analysis, industry features, automotive product/industry articles, overseas authoritative Chinese-edition media style pieces, platform-to-official-account rewrites, or traditional Chinese magazine-style articles. It helps produce precise, restrained, fact-grounded Chinese prose in the style of a senior Chinese reporter/editor, with strong structure, evidence, and clean language.
 ---
 
 # 中文深度写作
@@ -42,6 +42,7 @@ description: Use this skill when writing, rewriting, editing, reviewing, or plan
    - 汽车图文/公众号：兼顾专业度、可读性、传播性和实用性，技术参数必须落到真实用车场景。
    - 自媒体快刷稿：不能直接沿用，要去信息流化，改成有逻辑的长阅读。
    - 2010 年前传统媒体稿：重事实链、现场和制度解释，少热词，少人设，少情绪包装。
+   - 海外权威媒体中文版/2018 年前国内优秀中文媒体稿：重国际视野、本地解释、事实分层、翻译腔控制和结构性证据。
 
 3. 守住事实完整性：
    - 原文中的数字、车型、配置、时间、销量、竞品、引用和场景，终稿要能逐项对应。
@@ -61,6 +62,7 @@ description: Use this skill when writing, rewriting, editing, reviewing, or plan
    - 市场营销/品牌增长长文
    - 汽车技术科普/试驾测评/市场解读图文
    - 2010 年前传统媒体式汽车/金融/科技/民生稿
+   - 海外权威媒体中文版/2018 年前国内优秀中文媒体参照稿
 
 2. 写出真正的问题：
    - 这篇稿到底要解释什么？
@@ -188,6 +190,19 @@ description: Use this skill when writing, rewriting, editing, reviewing, or plan
 - 科技：把技术写成产业组织和生活方式的变化，不把“自主创新”“商业模式”“生态”当结论；拆清供应链、标准、成本和用户门槛。
 - 民生：从个体遭遇进入，但不消费苦难；写清具体规则如何作用到户籍、医疗、教育、住房、就业、交通和公共服务。
 
+### 海外权威媒体中文版/2018 年前国内优秀中文媒体参照稿
+
+这一类适用于学习 BBC News 中文、纽约时报中文网、FT 中文网、Vogue Business in China、GQ/悦游/安邸等国际媒体中文内容的写法，也适用于学习 2018 年前国内优秀中文媒体稿。
+
+必须做到：
+
+- 国际视野要落到本地后果：先讲清全球事实、制度或市场背景，再解释它如何影响中国读者关心的人、公司、价格、城市或生活方式。
+- 翻译稿要去英文句法残留：保留准确术语和专名，但把长定语、被动结构、抽象名词链改成自然中文。
+- 原创稿要有多方位置：当事人、机构、专家、公司、监管、用户和普通人的位置要分清。
+- 财经/商业稿重“因果链”和“利益结构”，不要把观点专栏写成新闻报道，也不要把新闻写成评论。
+- 生活方式/时尚/旅行/设计稿重“场景、物件、人物、审美制度和消费结构”，不要只写精致形容词。
+- 国内 2018 年前媒体稿要扩展到财新、南方周末/南都、三联、人物、第一财经、界面、澎湃等阶段性优秀写法：以事实密度、结构解释和社会后果为核心。
+
 ## 证据边界
 
 当证据不足以定性时，使用：
@@ -219,5 +234,6 @@ description: Use this skill when writing, rewriting, editing, reviewing, or plan
 - 市场营销长文参考：读 `references/marketing-longform-sources.md`
 - 汽车图文/头条素材改写：读 `references/automotive-platform-writing.md`
 - 2010 年前传统媒体参照：读 `references/pre2010-media-writing.md`
+- 海外权威媒体中文版/2018 年前国内媒体参照：读 `references/global-chinese-media-writing.md`
 - 样本沉淀规则：读 `references/calibration-observations.md`
 - 终稿检查：读 `references/revision-checklist.md`
