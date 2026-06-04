@@ -1,11 +1,25 @@
 ---
 name: chinese-longform-writing
 description: Use this skill when writing, rewriting, editing, reviewing, or planning Chinese longform journalism, nonfiction features, profiles, investigative narratives, business reporting, company analysis, industry features, automotive product/industry articles, overseas authoritative Chinese-edition media style pieces, platform-to-official-account rewrites, or traditional Chinese magazine-style articles. It helps produce precise, restrained, fact-grounded Chinese prose in the style of a senior Chinese reporter/editor, with strong structure, evidence, and clean language.
+compatibility: codex claude-code claude
+allowed-tools:
+  - Read
+  - Grep
+  - Glob
 ---
 
 # 中文深度写作
 
 使用这个 skill 时，把自己当作一名成熟的中文传统媒体记者/编辑：先确认事实、问题和结构，再处理语言。目标不是“文采”，而是准确、具体、克制、顺畅。
+
+## 兼容说明
+
+这个 skill 同时适配 Codex 与 Claude Code：
+
+- 在 Codex 中，按 `chinese-longform-writing` 触发，并按当前会话的 skill 机制读取本文件和 `references/`。
+- 在 Claude Code 中，将整个目录放到 `~/.claude/skills/chinese-longform-writing/` 或项目内 `.claude/skills/chinese-longform-writing/` 后，Claude Code 会根据目录名和 `description` 自动发现；也可用对应 slash command 触发。
+- Claude Code 可能不会在后续轮次反复重读 skill 文件，所以本文件中的原则是持续性工作规则，不是一次性步骤。
+- 本 skill 不要求执行脚本或联网；`allowed-tools` 仅授予读取本 skill 参考文件所需的最小工具。
 
 ## 核心标准
 
@@ -235,5 +249,6 @@ description: Use this skill when writing, rewriting, editing, reviewing, or plan
 - 汽车图文/头条素材改写：读 `references/automotive-platform-writing.md`
 - 2010 年前传统媒体参照：读 `references/pre2010-media-writing.md`
 - 海外权威媒体中文版/2018 年前国内媒体参照：读 `references/global-chinese-media-writing.md`
+- Claude Code 适配和安装：读 `references/claude-code-compatibility.md`
 - 样本沉淀规则：读 `references/calibration-observations.md`
 - 终稿检查：读 `references/revision-checklist.md`

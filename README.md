@@ -2,6 +2,8 @@
 
 中文深度写作 skill。用于中文长文、非虚构、特稿、商业报道、产业分析、汽车图文、金融/科技/民生类媒体稿、海外权威媒体中文版参照稿的写作、改写、审稿和结构规划。
 
+已适配 Codex、Claude Code 和 Claude Skills 的 `SKILL.md` 目录结构。
+
 这个 skill 的目标不是让文字“更有文采”，而是让文章更像成熟中文媒体编辑处理过的稿件：事实清楚，结构稳，判断有证据，语言克制、具体、自然。
 
 ## 适用场景
@@ -70,9 +72,10 @@
 └── references/
     ├── automotive-platform-writing.md
     ├── calibration-observations.md
+    ├── claude-code-compatibility.md
+    ├── global-chinese-media-writing.md
     ├── marketing-longform-sources.md
     ├── media-style-cards.md
-    ├── global-chinese-media-writing.md
     ├── pre2010-media-writing.md
     ├── revision-checklist.md
     ├── structure-patterns.md
@@ -81,11 +84,13 @@
 
 ## 安装
 
+### Codex
+
 把仓库放到 Codex skills 目录下：
 
 ```bash
 mkdir -p ~/.codex/skills
-git clone https://github.com/<your-name>/chinese-longform-writing.git ~/.codex/skills/chinese-longform-writing
+git clone https://github.com/mjlens-spec/chinese-longform-writing.git ~/.codex/skills/chinese-longform-writing
 ```
 
 如果已经有旧版本，可以进入目录后更新：
@@ -94,6 +99,28 @@ git clone https://github.com/<your-name>/chinese-longform-writing.git ~/.codex/s
 cd ~/.codex/skills/chinese-longform-writing
 git pull
 ```
+
+### Claude Code
+
+把仓库放到 Claude Code 的个人 skills 目录下：
+
+```bash
+mkdir -p ~/.claude/skills
+git clone https://github.com/mjlens-spec/chinese-longform-writing.git ~/.claude/skills/chinese-longform-writing
+```
+
+也可以放到项目内：
+
+```bash
+mkdir -p .claude/skills
+git clone https://github.com/mjlens-spec/chinese-longform-writing.git .claude/skills/chinese-longform-writing
+```
+
+Claude Code 会根据 `SKILL.md` 的 `description` 自动发现，也可以通过目录名对应的 slash command 触发。
+
+### Codex 与 Claude Code 共用
+
+如果你希望两个工具使用同一份规则，推荐分别 clone 到各自默认目录，更新时分别 `git pull`。也可以用符号链接共享同一份本地仓库，但要确保 `SKILL.md` 位于 `~/.claude/skills/chinese-longform-writing/` 下。
 
 ## 使用方式
 
